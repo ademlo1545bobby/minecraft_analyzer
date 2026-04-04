@@ -1,0 +1,20 @@
+# Minecraft Analyzer v4 dependencies
+# Python 3.7+ recommended
+
+# Networking
+socket
+
+# JSON handling
+json
+
+# Date/time utilities
+datetime
+
+# System utilities
+os
+sys
+time
+struct
+random
+math
+threading
