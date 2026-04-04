@@ -44,4 +44,4 @@ pkg install git python
 
 git clone https://github.com/ademlo1545bobby/minecraft_analyzer.git
 cd minecraft-analyzer
-python main.py
+python minecraft_analyzer_v4.py

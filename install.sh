@@ -27,10 +27,10 @@ git clone https://github.com/ademlo1545bobby/minecraft_analyzer.git
 cd minecraft-analyzer || exit
 
 # Make the main script executable
-chmod +x main.py
+chmod +x minecraft_analyzer_v4.py
 
 echo ""
 echo "✅ Installation complete!"
 echo "🚀 To start the program, run:"
 echo "cd minecraft-analyzer"
-echo "python main.py"
+echo "python minecraft_analyzer_v4.py"
